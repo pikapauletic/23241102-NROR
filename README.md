@@ -23,7 +23,7 @@ Projekt je razdeljen na faze:
     ├── README.md    navodila za 2. fazo
     ├── faza2.cpp    program v C++
     ├── primerjava_resitev.m
-    └── lopatica_mreza.vtk
+    └── *.vtk        rezultati za vse štiri mreže
 ```
 
 ### `porocilo/`
