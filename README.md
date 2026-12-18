@@ -48,7 +48,7 @@ Vhodne mreže, ki jih uporabljajo vse faze. Lopatica je podana v štirih gostota
 ### `faza2/`
 - `faza2.cpp` – program, ki izpiše število iteracij in čas reševanja za obe metodi
 - `primerjava_resitev.m` – primerjava obeh rešitev z direktno rešitvijo `T = A\b` v MATLAB-u
-- `lopatica_mreza.vtk` – rezultat za osnovno mrežo s poljema `T_GS` in `T_Jacobi`
+- `lopatica_mreza.vtk`, `_r1`, `_r2`, `_r3` – rezultati za vse štiri mreže s poljema `T_GS` in `T_Jacobi`
 
 ## Potrebna programska oprema
 - MATLAB (1. faza in preverjanje napake)
